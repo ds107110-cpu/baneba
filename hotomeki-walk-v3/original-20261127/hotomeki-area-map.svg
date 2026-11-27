@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 886 1772" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">久留米ほとめき通り商店街の案内図</title><desc id="map-desc">上が西鉄久留米駅、下が六ツ門。商店街の区間を淡い色で示す略図。</desc>
+<g id="roads" fill="white"><path d="M0 0H886V1772H0Z"/></g>
+<g id="blocks" fill="#dfdfdf">
+<path d="M95 25l26 83H96z M153 25h263l6 28-249 66z M438 25h120l-117 26z M600 56l188-39v69l-152 117z M415 100l163-38 40 145-58 54-133-83z M646 209l142-101v140l-120 39z M188 149l208-45 15 43-92 144-127-72z M95 179l37 22v111H95z M548 313l78-83 40 157z M676 295l112-30v194l-88-56z M186 265l116 67-17 31-99-47z M349 372l74-115 65 43-66 114z M447 454l34-39 289 193H616z M645 459l40-38 104 63v89z M95 339h38v238H95z M188 360l166 107v124H188z M381 486l142 105H381z M645 627h143v159z M654 741l89 131v62l-89 27z M654 970l90-34v28l-90 33z M654 1003l90-28v113h-90z"/>
+<path d="M96 595h37v227H96z M96 840h37v242H96z M96 1108h38v177H96z M96 1302h39v148H96z M97 1467h39v185H97z M97 1687h39v65H97z M188 608h169v52H188z M188 667h169v177H188z M188 858h169v229H188z M382 608h179l31 41v77H382z M383 737h209v107H383z M383 858h209v88H383z M383 952h209v137H383z M188 1114h169v137H188z M188 1256h74v32h-74z M268 1256h89v32h-89z M383 1114h103v177H383z M502 1114h90v177h-90z M654 1114h92v88h-92z M654 1213h93v80h-93z M187 1305h171v149H187z M187 1469h172v183H187z M383 1306h103v151H383z M502 1306h91v151h-91z M654 1306h94v151h-94z M384 1472h209v181H384z M654 1472h95v181h-95z M186 1687h172v65H186z M384 1687h210v65H384z M654 1687h97v65h-97z"/>
+</g>
+<path id="city-plaza" fill="#eeeeec" d="M201 1310h151v137h-44v28h46v171H206v-170h35v-28h-40z"/>
+<path id="higashimachi-park" fill="#dfeda4" stroke="#fff" stroke-width="2" d="M424 959h159v126H424z"/>
+<path id="ikemachi-river" fill="#81d2fc" d="M607 673l26 38v15h-26z M608 737h25v107h-25z M608 858h26v88h-26z M609 952h25v137h-25z M609 1114h25v179h-25z M609 1306h26v151h-26z M610 1472h26v181h-26z M610 1687h26v65h-26z"/>
+<g id="railway"><path stroke="#251e1a" stroke-width="16" d="M95 122l694 406"/><path fill="white" stroke="#222" stroke-width="2" d="M260 180l260 151-33 46-260-148z"/></g>
+<g id="shopping-streets">
+<path id="nishitetsu-ekimae" fill="#c87f91" d="M189 359l166 108v124l-19-21v-94l-147-93z M381 486l43 26-8 6-15-5v57l-20 21z"/>
+<path id="bell-mall" fill="#f598a2" d="M189 569h148l18 22H189z M401 570h99l23 21H381z M188 608h169l-20 21H210z M382 608h162l21 21H402z"/>
+<path id="higashimachi-meiji" fill="#90e4f4" d="M188 609l25 21v30h-25z M188 667h25v177h-25z M188 858h25v136h-25z"/>
+<path id="nishisakae" fill="#bdbdbd" d="M188 994h25v67h59v26h-84z"/>
+<path id="ichibangai" fill="#a0e7b5" d="M337 629l20-21v52h-20z M336 667h21v177h-21z M336 858h21v229h-21z M382 609l21 21v96h-21z M383 737h20v107h-20z M383 858h21v88h-21z M383 952h21v137h-21z"/>
+<path id="mutsumon-akebono" fill="#cfa4d6" d="M383 1306h24v71h-24z M383 1383h24v74h-24z"/>
+<path id="mutsumon" fill="#fff0a0" d="M384 1472h23v160h35v21h-58z"/>
+</g><g id="map-labels" fill="#959ca0" opacity=".78" text-anchor="middle" font-family="sans-serif" font-size="22"><text transform="translate(373 280) rotate(30)">西鉄久留米駅</text><text transform="translate(277 495) rotate(0)">西鉄駅前商店街</text><text transform="translate(466 586) rotate(0)">ベルモール商店街</text><text transform="translate(443 844) rotate(0)">一番街</text><text transform="translate(240 813) rotate(-90)">東町明治通り商店街</text><text transform="translate(264 1053) rotate(0)">西栄通り商店街</text><text transform="translate(447 1385) rotate(-90)">六ツ門あけぼの商店街</text><text transform="translate(451 1560) rotate(-90)">六ツ門商店街</text><text transform="translate(504 1030) rotate(0)">東町公園</text><text transform="translate(624 1190) rotate(90)">池町川</text></g></svg>
